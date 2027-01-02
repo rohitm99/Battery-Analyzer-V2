@@ -4,6 +4,14 @@ Combined battery cycling + Electrochemical Impedance Spectroscopy (EIS)
 instrument. ESP32-S3 firmware plus a Python host stack that builds cycling
 protocols, streams live telemetry, and plots interleaved EIS sweeps.
 
+Changes from V1 -> V2:
+- Hardware CC-CV charge transition
+- 12V bus power rail
+- eFuse for OVP/UVP/OCP
+- Current limit increase to 3A
+- CV charging for high voltage cells for 4.5V+
+- General board layout and component changes
+
 ---
 
 ## 1. Dependencies
